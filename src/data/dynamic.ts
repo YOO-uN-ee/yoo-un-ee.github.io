@@ -1,5 +1,5 @@
 // AUTO-GENERATED FILE. DO NOT EDIT.
-// Generated at: 2026-11-22T04:29:31.226870Z
+// Generated at: 2026-11-28T17:40:05.136787Z
 
 export const dynamicPubs = [
   {
@@ -11,7 +11,25 @@ export const dynamicPubs = [
       "paper": "https://arxiv.org/abs/2512.08016",
       "github": "https://github.com/knowledge-computing/FRIEDA",
       "webpage": "https://knowledge-computing.github.io/FRIEDA/",
-      "poster": '/posters/ICLR2026-FRIEDA-Poster.pdf',
+      "poster": "/posters/ICLR2026-FRIEDA-Poster.pdf"
+    }
+  },
+  {
+    "title": "ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts",
+    "authors": "",
+    "venue": "arXiv preprint arXiv:2611.27858",
+    "year": "2026",
+    "links": {
+      "paper": null
+    }
+  },
+  {
+    "title": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning",
+    "authors": "",
+    "venue": "arXiv preprint arXiv:2611.26787",
+    "year": "2026",
+    "links": {
+      "paper": null
     }
   },
   {
