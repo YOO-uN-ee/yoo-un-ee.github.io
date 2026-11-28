@@ -47,6 +47,7 @@ export const staticPubs = [
 		year: 2023,
 		links: {
 			paper: 'https://www.proquest.com/openview/1be717392643ea691fa02b3821920bd7/1?pq-origsite=gscholar&cbl=18750&diss=y#/',
+			pptx: '/presentations/neologisms.pptx',
 		}
 	}
 ]
