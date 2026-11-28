@@ -17,7 +17,7 @@ export const dynamicPubs = [
   {
     "title": "ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts",
     "authors": "Jiyoon Pyo, Jacob Arndt, Yao-Yi Chiang, Dalton Lunga",
-    "venue": "arXiv preprint arXiv:2611.27858",
+    "venue": "Preprint, Under Review",
     "year": "2026",
     "links": {
       "paper": "https://arxiv.org/abs/2611.27858"
@@ -26,7 +26,7 @@ export const dynamicPubs = [
   {
     "title": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning",
     "authors": "Jiyoon Pyo, Dongwon Jung, Zekun Li, Nayeon Kim, Muhao Chen, Yao-Yi Chiang",
-    "venue": "arXiv preprint arXiv:2611.26787",
+    "venue": "Preprint, Under Review",
     "year": "2026",
     "links": {
       "paper": "https://arxiv.org/abs/2611.26787"
