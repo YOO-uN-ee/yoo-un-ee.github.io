@@ -15,21 +15,6 @@ export const researchExperience = [
 		},
 	},
 	{
-		role: 'Graduate Research Assistant',
-		roleKo: '대학원 연구조교',
-		institution: 'University of Minnesota · Knowledge Computing Lab',
-		institutionKo: '미네소타 대학교 · Knowledge Computing Lab',
-		dates: '2023–2026',
-		datesKo: '2023년–2026년',
-		description: 'Co-developed FRIEDA, a benchmark for multi-step reasoning across maps, and worked on natural language processing pipelines to identify and georeference racial covenants in historical property records.',
-		descriptionKo: '여러 지도에 걸친 다단계 추론을 평가하는 FRIEDA 벤치마크를 공동 개발하고, 역사적 부동산 기록에서 인종 차별 약정을 찾아 지리적 위치를 부여하는 자연어 처리 파이프라인 연구에 참여했습니다.',
-		link: {
-			text: 'FRIEDA paper',
-			textKo: 'FRIEDA 논문',
-			href: 'https://arxiv.org/abs/2512.08016',
-		},
-	},
-	{
 		role: 'Research Intern',
 		roleKo: '연구 인턴',
 		institution: 'Reykjavík University · Language and Voice Lab',
